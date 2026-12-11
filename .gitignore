@@ -1,0 +1,5 @@
+/captures/
+/recordings/
+/runs/
+/.env
+/.env.*
